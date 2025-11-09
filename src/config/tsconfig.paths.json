@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "paths": {
+      "@/features/*": ["./features/*"],
+      "@/shared/*": ["./shared/*"],
+      "@/pages/*": ["./pages/*"],
+      "@/config/*": ["./config/*"],
+      "@/types/*": ["./types/*"]
+    }
+  }
+}
+
